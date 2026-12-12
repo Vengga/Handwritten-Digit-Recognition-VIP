@@ -10,10 +10,10 @@ Application : Streamlit Web App (Frontend + Inference)
 Group       : Group 2
 
 Team Members:
-1. Venggadanaathan A/L K.Salvam - 1231303562
-2. Yasha Durgashine - 1221308310
-3. Pavithira Saravanan - 1211110400
-4. Tharraniah Tamilwanan - 1211111799
+1. Venggadanaathan A/L K.Salvam
+2. Yasha Durgashine
+3. Pavithira Saravanan
+4. Tharraniah Tamilwanan
 -----------------------------------------------------------
 PROJECT DESCRIPTION
 -----------------------------------------------------------
